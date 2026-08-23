@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Olive & Ember | Menu</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="nav-container">
+    <a class="nav-brand" href="home.html">Olive & Ember</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">&#9776;</button>
+    <div class="nav-collapse" id="navCollapse">
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li class="nav-dropdown" id="menuDropdown">
+          <a class="dropdown-toggle active" href="menu.html">Menu &#9662;</a>
+          <ul class="dropdown-menu">
+            <li><a href="menu.html">Full Menu</a></li>
+            <li><a href="home.html">Chef's Picks</a></li>
+          </ul>
+        </li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+      <div class="nav-search">
+        <span class="search-icon">&#128269;</span>
+        <input type="search" id="siteSearch" placeholder="Search the menu...">
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section id="menu" class="page">
+  <div class="container">
+    <h2 class="section-title">Our Menu</h2>
+
+    <div class="list-row">
+      <div class="list-col">
+        <h3 class="section-title" style="font-size:1.2rem;">How to Order</h3>
+        <ol class="order-steps">
+          <li><strong>Browse</strong> the menu and pick your favourite dishes.</li>
+          <li><strong>Add to Cart</strong> using the button on each item.</li>
+          <li><strong>Checkout</strong> and we'll get cooking right away.</li>
+        </ol>
+      </div>
+      <div class="list-col">
+        <h3 class="section-title" style="font-size:1.2rem;">Dietary Legend</h3>
+        <dl class="dietary-legend">
+          <dt>Veg</dt>
+          <dd>Made with plant-based ingredients only.</dd>
+          <dt>Non-Veg</dt>
+          <dd>Contains meat, poultry, or seafood.</dd>
+          <dt>Spicy</dt>
+          <dd>Prepared with a noticeable chilli kick.</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="grid" id="menuGrid">
+
+      <div class="card">
+        <img class="food-img" src="roll.jpg" alt="Spring Rolls">
+        <h3>Spring Rolls</h3>
+        <p class="desc">Vegetable-stuffed rolls, sweet chilli dip</p>
+        <p class="price">₹179</p>
+        <button class="btn add-btn">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img class="food-img" src="pizza.jpg" alt="Margherita Pizza">
+        <h3>Margherita Pizza</h3>
+        <p class="desc">Fresh mozzarella, basil, tomato sauce</p>
+        <p class="price">₹349</p>
+        <button class="btn add-btn">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img class="food-img" src="burger.jpg" alt="Grilled Burger">
+        <h3>Grilled Burger</h3>
+        <p class="desc">Char-grilled patty, cheddar, house sauce</p>
+        <p class="price">₹279</p>
+        <button class="btn add-btn">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img class="food-img" src="butter.jpg" alt="Butter Chicken">
+        <h3>Butter Chicken</h3>
+        <p class="desc">Tandoori chicken in a buttery tomato gravy</p>
+        <p class="price">₹329</p>
+        <button class="btn add-btn">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img class="food-img" src="biryani.jpg" alt="Chicken Biryani">
+        <h3>Chicken Biryani</h3>
+        <p class="desc">Fragrant rice layered with spiced chicken</p>
+        <p class="price">₹319</p>
+        <button class="btn add-btn">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img class="food-img" src="momos.jpg" alt="Veg Momos">
+        <h3>Veg Momos</h3>
+        <p class="desc">Steamed dumplings, spicy chutney</p>
+        <p class="price">₹169</p>
+        <button class="btn add-btn">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img class="food-img" src="salad.jpg" alt="Caesar Salad">
+        <h3>Caesar Salad</h3>
+        <p class="desc">Crisp lettuce, parmesan, croutons</p>
+        <p class="price">₹219</p>
+        <button class="btn add-btn">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img class="food-img" src="fries.jpg" alt="French Fries">
+        <h3>French Fries</h3>
+        <p class="desc">Crispy golden fries, house seasoning</p>
+        <p class="price">₹129</p>
+        <button class="btn add-btn">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img class="food-img" src="lava.jpg" alt="Chocolate Lava Cake">
+        <h3>Chocolate Lava Cake</h3>
+        <p class="desc">Warm molten cake, vanilla ice cream</p>
+        <p class="price">₹189</p>
+        <button class="btn add-btn">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img class="food-img" src="milkshake.jpg" alt="Chocolate Milkshake">
+        <h3>Chocolate Milkshake</h3>
+        <p class="desc">Thick and creamy, topped with cream</p>
+        <p class="price">₹149</p>
+        <button class="btn add-btn">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img class="food-img" src="iced.jpg" alt="Iced Coffee">
+        <h3>Iced Coffee</h3>
+        <p class="desc">Chilled coffee blended with milk</p>
+        <p class="price">₹129</p>
+        <button class="btn add-btn">Add to Cart</button>
+      </div>
+
+    </div>
+
+    <ul class="pagination" id="menuPagination"></ul>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 Olive & Ember Restaurant
+</footer>
+
+<div id="cartAlertHolder" class="alert-holder"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
