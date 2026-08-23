@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Olive & Ember | Home</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Bootstrap 5 -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<!-- Your original design, unchanged -->
+<link rel="stylesheet" href="style.css">
+<!-- Additive layer for the new Bootstrap pieces only -->
+<link rel="stylesheet" href="bootstrap-custom.css">
+</head>
+<body>
+
+<!-- TASK 3: Navbar with dropdown + search input-group -->
+<nav class="navbar navbar-expand-lg navbar-dark ember-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="home.html">Olive & Ember</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="menu.html" id="menuDropdown" role="button" data-bs-toggle="dropdown">Menu</a>
+          <ul class="dropdown-menu" aria-labelledby="menuDropdown">
+            <li><a class="dropdown-item" href="menu.html">Full Menu</a></li>
+            <li><a class="dropdown-item" href="home.html">Chef's Picks</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+      </ul>
+      <form class="d-flex" role="search" onsubmit="return false;">
+        <div class="input-group">
+          <span class="input-group-text"><i class="bi bi-search"></i></span>
+          <input type="search" id="siteSearch" class="form-control" placeholder="Search the menu...">
+        </div>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<section id="home" class="page">
+
+  <!-- TASK 1: container-fluid for the full-bleed hero -->
+  <div class="container-fluid px-0">
+    <div class="hero">
+      <h1>Olive & Ember</h1>
+      <p class="tagline">Fine home-style dining, made simple</p>
+      <a href="menu.html" class="btn">View Menu</a>
+    </div>
+  </div>
+
+  <!-- TASK 1: container to keep everything below margin-aligned -->
+  <div class="container">
+
+    <!-- TASK 4: rounded-circle avatar -->
+    <div class="row align-items-center mb-5">
+      <div class="col-md-3 col-sm-12 text-center mb-3 mb-md-0">
+        <img src="chef.jpg"
+             alt="Head Chef portrait" class="rounded-circle img-fluid chef-avatar">
+      </div>
+      <div class="col-md-9 col-sm-12">
+        <h2 class="section-title">From Our Kitchen</h2>
+        <p>Every dish at Olive & Ember is prepared fresh in-house, using recipes passed down through
+          generations. Our head chef leads a small team focused on simple, honest, home-style cooking.</p>
+      </div>
+    </div>
+
+    <h2 class="section-title">Chef's Picks</h2>
+
+    <!-- TASK 2: responsive grid, 3-up on desktop, stacked on mobile -->
+    <div class="row g-4">
+      <div class="col-md-4 col-sm-12">
+        <div class="card">
+          <img class="food-img" src="pizza.jpg" alt="Margherita Pizza">
+          <h3>Margherita Pizza</h3>
+          <p class="desc">Fresh mozzarella, basil, tomato sauce</p>
+          <p class="price">₹349</p>
+          <button class="btn add-btn">Add to Cart</button>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-12">
+        <div class="card">
+          <img class="food-img" src="burger.jpg" alt="Grilled Burger">
+          <h3>Grilled Burger</h3>
+          <p class="desc">Char-grilled patty, cheddar, house sauce</p>
+          <p class="price">₹279</p>
+          <button class="btn add-btn">Add to Cart</button>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-12">
+        <div class="card">
+          <img class="food-img" src="pasta.jpg" alt="Alfredo Pasta">
+          <h3>Alfredo Pasta</h3>
+          <p class="desc">Penne in a creamy parmesan sauce</p>
+          <p class="price">₹299</p>
+          <button class="btn add-btn">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 Olive & Ember Restaurant
+</footer>
+
+<!-- TASK 5: dismissible "added to cart" alert renders here -->
+<div id="cartAlertHolder" class="alert-holder"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
