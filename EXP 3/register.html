@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Olive & Ember | Register</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Bootstrap CSS (Task 1-5) -->
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<!-- Loaded AFTER Bootstrap so the original design always wins -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Task 3: Navigation & Search Bar -->
+<nav class="site-nav navbar navbar-expand-lg">
+  <div class="nav-container container-fluid">
+    <a class="nav-brand navbar-brand" href="home.html">Olive & Ember</a>
+    <button class="nav-toggle navbar-toggler" id="navToggle" type="button"
+      data-bs-toggle="collapse" data-bs-target="#navCollapse"
+      aria-controls="navCollapse" aria-expanded="false" aria-label="Toggle menu">&#9776;</button>
+    <div class="nav-collapse collapse navbar-collapse" id="navCollapse">
+      <ul class="nav-links navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        <li class="nav-dropdown nav-item dropdown" id="menuDropdown">
+          <a class="dropdown-toggle nav-link" href="menu.html" data-bs-toggle="dropdown" aria-expanded="false">Menu &#9662;</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="menu.html">Full Menu</a></li>
+            <li><a class="dropdown-item" href="home.html">Chef's Picks</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="active nav-link" href="register.html">Register</a></li>
+      </ul>
+      <div class="nav-search input-group">
+        <span class="search-icon input-group-text">&#128269;</span>
+        <input type="search" class="form-control" placeholder="Search the menu...">
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section id="register" class="page">
+  <div class="container">
+
+    <!-- Task 5: Alerts & Pagination -->
+    <div class="alert-wrap">
+      <div class="alert alert-success alert-dismissible" role="alert">
+        Create your account to start ordering online.
+        <button type="button" class="alert-close" aria-label="Close">&times;</button>
+      </div>
+    </div>
+
+    <div class="form-box">
+      <h2>Create an Account</h2>
+      <form action="#">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label for="regemail">Email Address</label>
+        <input type="email" id="regemail" placeholder="Enter your email">
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number">
+
+        <label for="regpassword">Password</label>
+        <input type="password" id="regpassword" placeholder="Create a password">
+
+        <button type="submit" class="btn">Register</button>
+      </form>
+      <p>Already have an account? <a href="login.html">Login here</a></p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 Olive & Ember Restaurant
+</footer>
+
+<!-- Bootstrap JS bundle (needed for navbar toggle / dropdown data-bs-* attributes) -->
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
